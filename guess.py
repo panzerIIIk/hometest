@@ -4,7 +4,10 @@ Created on Mon Jan 26 20:08:05 2026
 
 @author: USER
 """
+
+# 我是第三個分支
 start,end=1,10
+count = 3
 import random
 
 # 產生亂數
@@ -12,8 +15,8 @@ x=random.randint(start, end)
 # 提示答案
 #print(x)
 
-for i in range(10):
-    y=int(input(f"請猜一個數字({start}, {end}:)"))
+for i in range(count):
+    y=int(input(f"第{i+1}次,請猜一個數字{start}~{end}:"))
     
     # 猜對 + break
     if x==y:
